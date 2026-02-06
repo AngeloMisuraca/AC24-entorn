@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\angel\\Desktop\\PROYECTOS VSCODE\\Entorn\\AC24 Unit Testing\\CodeTest\\CodeTest.csproj": {}
+    "C:\\Users\\angel\\Desktop\\PROYECTOS VSCODE\\Entorn\\AC24\\AC24 Unit Testing\\CodeTest\\CodeTest.csproj": {}
   },
   "projects": {
-    "C:\\Users\\angel\\Desktop\\PROYECTOS VSCODE\\Entorn\\AC24 Unit Testing\\CodeTest\\CodeTest.csproj": {
+    "C:\\Users\\angel\\Desktop\\PROYECTOS VSCODE\\Entorn\\AC24\\AC24 Unit Testing\\CodeTest\\CodeTest.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\angel\\Desktop\\PROYECTOS VSCODE\\Entorn\\AC24 Unit Testing\\CodeTest\\CodeTest.csproj",
+        "projectUniqueName": "C:\\Users\\angel\\Desktop\\PROYECTOS VSCODE\\Entorn\\AC24\\AC24 Unit Testing\\CodeTest\\CodeTest.csproj",
         "projectName": "CodeTest",
-        "projectPath": "C:\\Users\\angel\\Desktop\\PROYECTOS VSCODE\\Entorn\\AC24 Unit Testing\\CodeTest\\CodeTest.csproj",
+        "projectPath": "C:\\Users\\angel\\Desktop\\PROYECTOS VSCODE\\Entorn\\AC24\\AC24 Unit Testing\\CodeTest\\CodeTest.csproj",
         "packagesPath": "C:\\Users\\angel\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\angel\\Desktop\\PROYECTOS VSCODE\\Entorn\\AC24 Unit Testing\\CodeTest\\obj\\",
+        "outputPath": "C:\\Users\\angel\\Desktop\\PROYECTOS VSCODE\\Entorn\\AC24\\AC24 Unit Testing\\CodeTest\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\angel\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -43,22 +43,6 @@
       "frameworks": {
         "net9.0": {
           "targetAlias": "net9.0",
-          "dependencies": {
-            "Microsoft.NET.Test.Sdk": {
-              "target": "Package",
-              "version": "[18.0.1, )"
-            },
-            "xunit": {
-              "target": "Package",
-              "version": "[2.9.3, )"
-            },
-            "xunit.runner.visualstudio": {
-              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
-              "suppressParent": "All",
-              "target": "Package",
-              "version": "[3.1.5, )"
-            }
-          },
           "imports": [
             "net461",
             "net462",
